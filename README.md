@@ -12,6 +12,7 @@ Business, strategy and product work by **Shubham Tanna**: the analysis behind th
 | [EPL transfer value](epl-transfer-value/) | Age, club rank, goals and minutes drive Premier League value; the model explains 68.4%. A replication of Li (2020). | Report, regression tables |
 | [LinkUp](linkup/) | A 12-screen clickable prototype for joining local group activities. | Figma screens |
 | [Hope for Recovery](hope-for-recovery/) | Secured a psychiatrist and hosted a live expert session for a student anti-substance-abuse campaign. | Strategy deck, content calendar, Instagram |
+| [The First Rule of Losing the Ball](first-rule/) | Press with two in midfield, get back everywhere else: a free tool pricing pressing and positioning decisions from SkillCorner tracking and pose data. | Live tool, code repo, video |
 
 Team projects say so in their README, along with what I personally did.
 
